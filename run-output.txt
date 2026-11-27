@@ -1,0 +1,49 @@
+
+===== EMPLOYEE PAYROLL SYSTEM =====
+1. Add Employee
+2. Display All Payroll
+3. Search Employee by Id
+4. Exit
+Enter your choice: 
+--- Payroll of All Employees ---
+--------------------------------------------------
+ID: 101 | Name: Rahul Verma | Basic Pay: Rs. 50000 | HRA: Rs. 10000.00 | DA: Rs. 5000.00 | Bonus: Rs. 2500.00
+Net Salary: Rs. 65000.00
+--------------------------------------------------
+--------------------------------------------------
+ID: 102 | Name: Priya Patel | Hourly Rate: Rs. 400 | Hours: 80
+Net Salary: Rs. 32000
+--------------------------------------------------
+--------------------------------------------------
+ID: 103 | Name: Amit Kumar | Contract: Rs. 120000 for 6 months
+Net Salary: Rs. 120000
+--------------------------------------------------
+Total Payroll: Rs. 217000.00
+
+===== EMPLOYEE PAYROLL SYSTEM =====
+1. Add Employee
+2. Display All Payroll
+3. Search Employee by Id
+4. Exit
+Enter your choice: Employee type: 1-Full Time, 2-Part Time, 3-Contract
+Enter type: Enter Id: Enter Name: Enter Basic Pay: Employee added successfully!
+
+===== EMPLOYEE PAYROLL SYSTEM =====
+1. Add Employee
+2. Display All Payroll
+3. Search Employee by Id
+4. Exit
+Enter your choice: Enter Id to search: 
+Employee found:
+--------------------------------------------------
+ID: 101 | Name: Rahul Verma | Basic Pay: Rs. 50000 | HRA: Rs. 10000.00 | DA: Rs. 5000.00 | Bonus: Rs. 2500.00
+Net Salary: Rs. 65000.00
+--------------------------------------------------
+
+===== EMPLOYEE PAYROLL SYSTEM =====
+1. Add Employee
+2. Display All Payroll
+3. Search Employee by Id
+4. Exit
+Enter your choice: Total employees: 4
+Exiting... Thank you!
